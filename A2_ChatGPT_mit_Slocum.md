@@ -54,7 +54,46 @@ Untersuchung, ob sich die kartographische Qualität der möglichst eigenständig
 
 **Vollständige, unveränderte Antwort der KI:**
 
-[Hier einfügen oder auf archivierte Originalantwort verlinken. Nicht nachträglich korrigieren.]
+[Die Wohnbevölkerungszahlen aller 25 Kantone wurden aus der historischen Tabelle übernommen. Die Kantonsbezeichnungen entsprechen der Quelle.
+
+CSV-Datei herunterladen
+Kanton,Bevölkerung_1850,Bevölkerung_1900
+Zürich,250698,431036
+Bern,458301,589433
+Luzern,132843,146519
+Uri,14505,19700
+Schwyz,44168,55385
+Obwalden,13799,15260
+Nidwalden,11339,13070
+Glarus,30213,32349
+Zug,17461,25093
+Fribourg,99891,127951
+Solothurn,69674,100762
+Basel-Stadt,29698,112227
+Basel-Land,47885,68497
+Schaffhausen,35300,41514
+Appenzell A.-Rh.,43621,55281
+Appenzell I.-Rh.,11272,13499
+St. Gallen,169625,250285
+Graubünden,89895,104520
+Aargau,199852,206498
+Thurgau,88908,113221
+Tessin,117759,138638
+Vaud,199575,281379
+Valais,81559,114438
+Neuchâtel,70753,126279
+Genève,64146,132609
+
+
+Hinweise zur Transkription:
+- Die Tausendertrennzeichen wurden entfernt, damit die Zahlen als numerische CSV-Werte verarbeitet werden können.
+- Es mussten keine Werte als unleserlich oder unsicher gekennzeichnet werden.
+- Die Summen der transkribierten Kantonswerte stimmen exakt mit den Gesamtsummen der historischen Tabelle überein:
+Jahr	Summe der Kantone	Originalquelle
+1850	2.392.740	2.392.740
+1900	3.315.443	3.315.443
+
+Die CSV-Datei enthält ausschließlich die angeforderten drei Spalten und die 25 Kantonszeilen, ohne zusätzliche Summenzeile.]
 
 **Datei der Erstextraktion:** [Pfad/Dateiname]
 
@@ -64,7 +103,95 @@ Untersuchung, ob sich die kartographische Qualität der möglichst eigenständig
 
 **Vollständige Antwort der KI:**
 
-[Hier einfügen oder auf archivierte Originalantwort verlinken.]
+[Worked for 59s
+Ich habe den bisherigen CSV-Datensatz erneut Zeile für Zeile mit der historischen Originaltabelle abgeglichen. Dabei wurden alle 25 Kantone sowie die Bevölkerungszahlen der Jahre 1850 und 1900 überprüft.
+
+1. Ergebnis der Überprüfung
+Geprüfte Kantone
+
+25 / 25
+Geprüfte Einzelwerte
+
+50 / 50
+Festgestellte Fehler
+
+0
+Ergebnis: Es waren keine Korrekturen erforderlich. Alle Bevölkerungszahlen stimmen mit den jeweiligen Kantonszeilen und Jahresspalten der Quelle überein.
+
+2. Kontrolle der Gesamtsummen
+Jahr
+
+Summe im CSV
+
+Originaltabelle
+
+Ergebnis
+
+1850
+
+2.392.740
+
+2.392.740
+
+
+1900
+
+3.315.443
+
+3.315.443
+
+
+Die historische Tabelle ordnet 1900 der zweiten Spalte und 1850 der letzten Spalte zu. Diese Zuordnung wurde im CSV korrekt umgesetzt.
+
+3. Änderungsprotokoll
+Prüfbereich
+
+Befund
+
+Änderung
+
+Kantonszuordnung
+
+Alle 25 Zuordnungen korrekt
+
+Keine
+
+Bevölkerung 1850
+
+Alle 25 Werte korrekt
+
+Keine
+
+Bevölkerung 1900
+
+Alle 25 Werte korrekt
+
+Keine
+
+Spaltenreihenfolge
+
+Entspricht der CSV-Vorgabe
+
+Keine
+
+Kantonsbezeichnungen
+
+Entsprechen der Quelle
+
+Keine
+
+Unleserliche Werte
+
+Keine festgestellt
+
+Keine
+
+4. Validierter Datensatz
+Überprüfte CSV-Datei herunterladen
+
+25 Kantone · 50 Bevölkerungswerte · UTF-8
+
+Fazit: Der ursprüngliche Datensatz kann unverändert weiterverwendet werden. Sowohl die Einzelwerte als auch deren Zuordnung zu den Kantonen und Untersuchungsjahren stimmen mit der vorliegenden historischen Originaltabelle überein.]
 
 **Datei nach Eigenkontrolle:** [Pfad/Dateiname]
 
