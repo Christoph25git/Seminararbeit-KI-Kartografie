@@ -311,7 +311,46 @@ Prüfstatus: Die CSV-Berechnungen, Summenkontrollen und Python-Syntax sind gepr�
 
 **Vollständige Antwort der KI:**
 
-[Hier unverändert einfügen oder verlinken.]
+[Neu erstelltes und geprüftes Projekt
+Projekt als ZIP herunterladen
+
+Neu erstellt · 350 KB · 9 Dateien · ZIP-Integrität erfolgreich geprüft
+
+
+
+Einzeldateien, falls der ZIP-Download erneut Probleme macht:
+Jupyter-Notebook (.ipynb)
+
+Installationsanleitung (README)
+
+Kartographischer Qualitätsbericht
+
+Python-Abhängigkeiten
+
+
+
+Ergebnis der Qualitätskontrolle
+Die überarbeitete Darstellung ist methodisch grundsätzlich akzeptabel. Die technische Erstellung wurde erfolgreich getestet, die endgültige historische Karte konnte aber mangels heruntergeladener Originalgeometrien noch nicht vollständig abgenommen werden.
+Kriterium	Bewertung
+Bevölkerungsberechnungen und Kantonszuordnung	Erfolgreich geprüft
+GIS-Verarbeitung und Exporte	Erfolgreich getestet
+Kartographische Darstellung absoluter Werte	Verbessert
+Farben, Legende, Typografie	Im Testbild kontrolliert und angepasst
+Historische Grenztreue	Noch mit amtlichen Geometrien zu prüfen
+
+Die wichtigste kartographische Änderung: Statt zwei Choroplethenkarten zeigt die neue Version die prozentuale Bevölkerungsveränderung als Karte und die absolute Veränderung als Balkendiagramm. Damit werden absolute Einwohnerzahlen nicht durch unterschiedlich grosse Kantonsflächen visuell verzerrt.
+
+Zusätzlich wurden Klassengrenzen, sequentielle Farbgebung, Nordrichtung, Massstabsleiste und Quellenhinweise überarbeitet. Eine festgestellte Überschneidung von Legende und Quellenangabe wurde korrigiert.
+Noch notwendige Schritte
+1. ZIP vollständig entpacken und den Projektordner in Visual Studio Code öffnen.
+2. Python-Abhängigkeiten anhand der README installieren und den Jupyter-Kernel auswählen.
+3. Das Notebook ausführen. Falls der automatische Geodatendownload scheitert, die historischen K4-Kantonsgrenzen vom 01.01.1900 über den amtlichen BFS-Geometriedownload beziehen und im Ordner daten/ ablegen. 
+   Applikation der Schweizer Gemeinden+1
+4. Die anschliessend erzeugte historische Karte hinsichtlich Kantonsumrissen und kleinflächigen Kantonen, insbesondere Basel-Stadt und Genf, visuell kontrollieren. Gegebenenfalls Detailausschnitte ergänzen.
+5. Vor einer wissenschaftlichen Veröffentlichung die vollständige Bibliographie der historischen Tabelle, den schwach lesbaren Wert für Uri 1850 und die konkreten Geodaten-Nutzungsbedingungen klären.
+Technischer Prüfstand: Das Notebook wurde vollständig mit synthetischen Testpolygonen ausgeführt. Dabei wurden PNG, SVG, CSV, GeoPackage und Provenienzdatei erfolgreich erzeugt. Die Testpolygone sind nicht Bestandteil des ZIPs und werden nicht als historische Schweizkarte ausgegeben.
+
+Die neue ZIP-Datei ist somit technisch geprüft und enthält die erforderlichen Projektdateien. Für eine wissenschaftlich belastbare endgültige Karte ist weiterhin der authentische BFS-Geodatensatz erforderlich.]
 
 **Änderungen zwischen Erst- und Endfassung:**
 
