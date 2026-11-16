@@ -91,7 +91,76 @@ Es sind keine fehlenden Werte vorhanden. Bei der vergrösserten Sichtprüfung un
 
 **Vollständige Antwort der KI:**
 
-[Hier einfügen oder auf archivierte Originalantwort verlinken.]
+[Worked for 3m 9s
+Ergebnis der erneuten Quellenprüfung
+Ich habe alle 25 Kantonseinträge anhand der historischen Originaltabelle erneut überprüft. Dabei wurden die Kantonsbezeichnungen, die Zeilenzuordnung und die Bevölkerungszahlen für 1850 und 1900 einzeln abgeglichen.
+
+Ergebnis: Es waren keine Datenkorrekturen erforderlich. Der bisherige CSV-Datensatz stimmt mit der erneuten Transkription überein.
+
+Dokumentation der Änderungen
+Prüfbereich
+
+Änderungen
+
+Kantonsbezeichnungen
+
+0
+
+Bevölkerungswerte 1850
+
+0
+
+Bevölkerungswerte 1900
+
+0
+
+Zuordnung der Jahreszahlen
+
+0
+
+Ergänzte Hinweise zur Lesbarkeit
+
+1
+
+Hinweis zur Quellenqualität: Beim Kanton Uri ist die vorletzte Ziffer des Wertes für 1850 im Scan schwach erkennbar. Die bisherige Lesung 14'505 wird durch den Abgleich mit der gedruckten Gesamtsumme gestützt. Diese Einschränkung ist nun im Prüfprotokoll dokumentiert.
+
+Kontrolle anhand der Gesamtsummen
+Jahr
+
+Summe der CSV
+
+Originaltabelle
+
+Abweichung
+
+1850
+
+2'392'740
+
+2'392'740
+
+0
+
+1900
+
+3'315'443
+
+3'315'443
+
+0
+
+Die Übereinstimmung der Summen ist eine zusätzliche Kontrolle; die Werte wurden auch einzeln anhand der Originaltabelle überprüft.
+
+Dateien
+Überprüfter CSV-Datensatz
+
+25 Kantonseinträge, unveränderte Daten
+
+Vollständiges Prüfprotokoll
+
+Prüfmethode, Änderungsdokumentation und Quellenhinweis
+
+Fazit: Die erneute Prüfung ergab keine nachweisbaren Transkriptions- oder Zuordnungsfehler. Die einzige Ergänzung betrifft die Dokumentation einer schwer erkennbaren Ziffer im Originalscan.]
 
 **Datei nach Eigenkontrolle:** [Pfad/Dateiname]
 
