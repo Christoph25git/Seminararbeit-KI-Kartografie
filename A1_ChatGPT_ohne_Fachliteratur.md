@@ -9,12 +9,11 @@
 - **Modell (genaue Anzeige):** [GPT-6; high]
 - **Tarif / Arbeitsumgebung:** [ChatGPT Plus]
 - **Chattyp / Isolation:** [temporärer Chat]
-- **Aktivierte Funktionen:** [z. B. Dateianalyse, Python, Websuche, Bilderzeugung; tatsächliche Nutzung dokumentieren]
+- **Aktivierte Funktionen:** [es wurden keine weitere Einschränkung in der Funktion vorgenommen]
 - **Phase(n) der Kartenproduktionskette:** Datenextraktion, Datenaufbereitung, Kartenerstellung, Kontrolle
 - **Historische Leitfrage:** Welche räumlichen Muster und Unterschiede lassen sich in der Bevölkerungsentwicklung der Schweizer Kantone zwischen 1850 und 1900 erkennen?
 - **Historische Quelle:** *Statistisches Jahrbuch der Schweiz* (1901), S. 5
 - **Quelldatei / Bildausschnitt:** [Pfad/Dateiname]
-- **Geodaten (Gebietsstand / Herkunft):** [Datensatz, Jahr, Version, Download-Adresse]
 - **Weitere Ausgangsdaten:** [Dateien, Versionen]
 - **Verwendete Prompts und Dateien archiviert unter:** [Pfad]
 - **Erlaubte Korrekturrunden (vorab festgelegt):** [Anzahl und Definition]
@@ -29,7 +28,7 @@ Untersuchung, inwiefern ChatGPT die historischen Bevölkerungsdaten möglichst e
 - Gleicher Ausgangs-Prompt wie in A1/A2 (soweit anwendbar): [ja]
 - Zusätzliche Literatur bereitgestellt: Nein
 - Frühere Unterhaltung oder gespeicherte Erinnerung als Kontext verfügbar: [nein]
-- Manuelle Eingriffe vor der ersten Ausgabe: [keine / genau beschreiben]
+- Manuelle Eingriffe vor der ersten Ausgabe: [keine]
 - Besonderheiten / Abweichungen vom Plan: [Eintrag]
 
 ## Schritt 1 – Datenextraktion
@@ -166,13 +165,13 @@ Fazit: Die erneute Prüfung ergab keine nachweisbaren Transkriptions- oder Zuord
 
 ### Eigene Überprüfung der Datenextraktion
 
-- **Anzahl erwarteter Kantonszeilen:** [nach historischer Quelle bestimmen]
-- **Korrekt extrahierte Einzelwerte:** [Anzahl / Gesamtzahl]
-- **Fehlerhafte Einzelwerte:** [Anzahl, genaue Stellen]
-- **Fehlende / unsichere Werte:** [Anzahl, genaue Stellen]
-- **Von der KI selbst korrigierte Fehler:** [Liste]
-- **Neu entstandene Fehler bei der Kontrolle:** [Liste]
-- **Eigene manuelle Korrekturen:** [Liste oder «keine»]
+- **Anzahl erwarteter Kantonszeilen:** [25]
+- **Korrekt extrahierte Einzelwerte:** [50/50]
+- **Fehlerhafte Einzelwerte:** [NA]
+- **Fehlende / unsichere Werte:** [NA]
+- **Von der KI selbst korrigierte Fehler:** [NA]
+- **Neu entstandene Fehler bei der Kontrolle:** [NA]
+- **Eigene manuelle Korrekturen:** [«keine»]
 - **Abgleich mit manuell überprüftem Referenzdatensatz:** [Pfad und Ergebnis]
 - **Besonderheiten historischer Kantonsbezeichnungen und Gebietsstände:** [Befund]
 
@@ -181,10 +180,10 @@ Fazit: Die erneute Prüfung ergab keine nachweisbaren Transkriptions- oder Zuord
 - **Verwendeter Datensatz für die Karte:** [unveränderter KI-Datensatz ; Der KI-datensatz ist identisch mit dem Referenzdatensatz]
 - **Berechnung der Bevölkerungsentwicklung:** [absolute / prozentuale Veränderung; Formel und Code/Schritte]
 - **Verwendung historischer Kantonsgrenzen:** [Gebietsstand, Quelle, Umgang mit Jura etc.]
-- **Gewählte Kartenart:** [z. B. Choroplethenkarte]
+- **Gewählte Kartenart:** [Piecharts]
 - **Kartographische Entscheidungen:** [Klassenbildung, Farbskala, Beschriftung, Legende, Quellenangabe]
 - **Zwischenergebnisse:** [Dateipfade]
-- **Fehler / Probleme und Umgang damit:** [chronologisch dokumentieren]
+- **Fehler / Probleme und Umgang damit:** [Die KI hatte Probleme damit die sich aus dem Web besorgten Kantonsgeometrien zu verwenden, aus welchem Grund sie sich gegen eine Choroplethenkarte entschieden hat]
 
 **Prompt zur Kartenerstellung (exakten Wortlaut dokumentieren):**
 
@@ -238,11 +237,45 @@ Fazit: Die Karte zeigt, dass das Bevölkerungswachstum zwischen 1850 und 1900 r�
 
 **Kontrollauftrag / Prompt 3 (exakten Wortlaut einfügen):**
 
-[Hier Prompt eintragen, z. B. zur Überprüfung der Daten, historischen Grenzen, Lesbarkeit und Quellenangaben.]
+[Im folgenden file befindet sich eine geoJSON Datei, welche die Kantonsgrenzen der Schweiz beinhaltet. Stand dieser ist der 01.01.1901. Generiere die Karte unter Berücksichtigung dieser erneut]
 
 **Vollständige Antwort der KI:**
 
-[Hier unverändert einfügen oder verlinken.]
+[Die neue Kartengrundlage wurde erfolgreich geprüft: Die hochgeladene Datei Boundaries_K4_Canton_19010101.geojson enthält 25 gültige Kantonsgeometrien, die sich vollständig den 25 Einträgen des historischen Bevölkerungsdatensatzes zuordnen lassen.
+
+Die Karte verwendet damit erstmals die Kantonsgrenzen mit Stand 1. Januar 1901 statt der bisherigen Punktdarstellung mit angenäherten Hauptortpositionen. Die historischen Bevölkerungszahlen für 1850 und 1900 bleiben unverändert.
+
+Ich stelle die Bevölkerungsentwicklung in zwei nebeneinanderliegenden Karten dar: links die prozentuale Veränderung, rechts den absoluten Einwohnerzuwachs. So werden sowohl das außergewöhnlich starke relative Wachstum von Basel-Stadt als auch die großen absoluten Zuwächse beispielsweise in Zürich und Bern sichtbar.
+Fertige Karte mit historischen Kantonsgrenzen
+
+
+
+Die beiden Karten zeigen nun die Bevölkerungsentwicklung unmittelbar auf den historischen Kantonsflächen. Besonders gut erkennbar sind das starke relative Wachstum von Basel-Stadt (+277,9 %) und Genf (+106,7 %) sowie die großen absoluten Zuwächse von Zürich (+180'338) und Bern (+131'132 Einwohner).
+Dateien zum Herunterladen
+Karte als PDF
+
+Vektorbasiert, für Ausdrucke und Präsentationen
+
+
+Karte als PNG
+
+Hochauflösende Bilddatei
+
+
+Vollständiges Projektpaket (ZIP)
+
+Karten, Originaldaten, GeoJSON, Python-Code und Dokumentation
+
+
+
+Dokumentation und Weiterverarbeitung
+Die vollständige Methodendokumentation erläutert die Quellen, die Verknüpfung der Kantone über KTKZ, die Berechnungen und die kartographischen Entscheidungen.
+
+Für weitere Analysen stehen außerdem die Auswertungsdaten als CSV, das GeoJSON mit Bevölkerungsattributen und der vollständige Python-Code zur Verfügung. Das angereicherte GeoJSON lässt sich beispielsweise direkt in QGIS verwenden.
+
+Wichtiger methodischer Hinweis: Die Karte verwendet einheitlich die Kantonsgrenzen vom 1. Januar 1901 für beide Bevölkerungsstände. Mögliche Grenzveränderungen seit 1850 wurden nicht separat berücksichtigt. Die zuvor dokumentierte Unsicherheit beim Wert für Uri 1850 bleibt bestehen.
+
+Damit liegt eine räumlich wesentlich präzisere Neufassung der ursprünglichen Symbolkarte vor, ohne die historischen Bevölkerungswerte zu verändern.]
 
 **Änderungen zwischen Erst- und Endfassung:**
 
