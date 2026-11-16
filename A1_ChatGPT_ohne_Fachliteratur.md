@@ -178,7 +178,7 @@ Fazit: Die erneute Prüfung ergab keine nachweisbaren Transkriptions- oder Zuord
 
 ## Schritt 2 – Datenaufbereitung und kartographische Umsetzung
 
-- **Verwendeter Datensatz für die Karte:** [unveränderter KI-Datensatz / selbst geprüfter Referenzdatensatz; begründen]
+- **Verwendeter Datensatz für die Karte:** [unveränderter KI-Datensatz ; Der KI-datensatz ist identisch mit dem Referenzdatensatz]
 - **Berechnung der Bevölkerungsentwicklung:** [absolute / prozentuale Veränderung; Formel und Code/Schritte]
 - **Verwendung historischer Kantonsgrenzen:** [Gebietsstand, Quelle, Umgang mit Jura etc.]
 - **Gewählte Kartenart:** [z. B. Choroplethenkarte]
@@ -190,7 +190,49 @@ Fazit: Die erneute Prüfung ergab keine nachweisbaren Transkriptions- oder Zuord
 
 > Erstelle auf Grundlage der zuvor extrahierten Bevölkerungszahlen eine Karte, die die räumlichen Muster und Unterschiede in der Bevölkerungsentwicklung der Schweizer Kantone zwischen 1850 und 1900 sichtbar macht. Entscheide möglichst eigenständig über den geeigneten kartographischen Aufbau. Dokumentiere die verwendeten Datenquellen, Arbeitsschritte und gegebenenfalls den erstellten Code. Weise auf Unsicherheiten hin.
 
-**Antwort der KI und entstandene Dateien:** [Originaltext / Pfade]
+**Antwort der KI und entstandene Dateien:** [Karte: Bevölkerungsentwicklung der Schweizer Kantone 1850–1900
+Ich habe eine thematische Karte auf Grundlage der zuvor überprüften Bevölkerungszahlen erstellt. Sie zeigt sowohl die prozentuale Bevölkerungszunahme als auch den absoluten Einwohnerzuwachs aller 25 historischen Kantonseinheiten.
+
+
+
+ Karte als PDF Gesamtpaket
+Kartographischer Aufbau
+Die Karte verwendet zwei visuelle Merkmale: Die Kreisfläche ist proportional zur absoluten Bevölkerungszunahme; die Kreisfarbe zeigt das relative Wachstum in fünf Kategorien. Als geografische Anker dienen angenäherte Positionen der Kantonshauptorte.
+
+Rechts ergänzt eine Rangfolge die zehn höchsten prozentualen Wachstumsraten. Basel-Stadt wird wegen seines außergewöhnlich hohen Zuwachses gesondert dargestellt.
+Wichtigste Ergebnisse
+Gesamtschweiz
++38,6 %
+922'703 zusätzliche Einwohner
+
+Stärkstes relatives Wachstum
++277,9 %
+Basel-Stadt
+
+Größter absoluter Zuwachs
++180'338
+Zürich
+
+
+Die Karte verdeutlicht erhebliche regionale Unterschiede. Neben Basel-Stadt verzeichnete Genf mit 106,7 % ein besonders starkes relatives Wachstum. Demgegenüber wuchs die Bevölkerung des Aargaus lediglich um 3,3 %.
+Datenquellen und Vorgehen
+Die historische Originaltabelle bildet die Grundlage aller Bevölkerungswerte. Für jeden Kanton wurden die absolute Differenz und die prozentuale Veränderung bezogen auf 1850 berechnet. Die kantonalen Summen wurden erneut mit den gedruckten Schweizer Gesamtwerten abgeglichen.
+
+Der generalisierte Länderumriss stammt aus geografischen Grenzdaten, die mit Matplotlib Basemap bereitgestellt werden. 
+basemap 2.0.0 documentation
+ Die vom Bundesamt für Statistik angebotenen historischen Verwaltungsgrenzen seit 1850 wurden recherchiert, aber für diese Symbolkarte nicht verwendet. 
+Swiss Statistics Portal
+
+
+Wesentliche Unsicherheiten: Die Darstellung verwendet keine rekonstruierten Kantonsgrenzen von 1900. Die Kreise sind an ungefähren Hauptortpositionen verankert und dürfen nicht als lokale Bevölkerungsverteilung interpretiert werden. Außerdem bleibt die im Originalscan schwach lesbare Ziffer für Uri 1850 eine dokumentierte Transkriptionsunsicherheit.
+Dokumentation und Dateien
+Die vollständige Dokumentation erläutert Datenquellen, Formeln, Kartengestaltung, Arbeitsschritte, Qualitätskontrollen und Unsicherheiten. Alle zur Reproduktion erforderlichen Dateien liegen vor.
+- Vollständige Methodendokumentation
+- Berechneter Datensatz als CSV
+- Python-Quellcode
+- Hochaufgelöste Karte als PNG
+- Gesamtpaket mit sämtlichen Dateien
+Fazit: Die Karte zeigt, dass das Bevölkerungswachstum zwischen 1850 und 1900 räumlich sehr ungleich verteilt war. Sie eignet sich als historisch-statistische Übersicht, nicht jedoch zur kleinräumigen Untersuchung der damaligen Bevölkerungsverteilung.]
 
 ## Schritt 3 – Kontrolle und Überarbeitung
 
