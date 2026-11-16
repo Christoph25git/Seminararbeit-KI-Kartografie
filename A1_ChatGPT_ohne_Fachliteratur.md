@@ -42,7 +42,46 @@ Untersuchung, inwiefern ChatGPT die historischen Bevölkerungsdaten möglichst e
 
 **Vollständige, unveränderte Antwort der KI:**
 
-[Hier einfügen oder auf archivierte Originalantwort verlinken. Nicht nachträglich korrigieren.]
+[Worked for 2m
+Die Wohnbevölkerung wurde für alle 25 in der historischen Quelle aufgeführten Kantonseinheiten für 1850 und 1900 extrahiert.
+
+Die Zahlenwerte wurden unverändert übernommen. Lediglich die Tausendertrennzeichen wurden entfernt, damit die CSV-Datei korrekt eingelesen werden kann.
+
+Kanton,Bevölkerung_1850,Bevölkerung_1900
+Zürich,250698,431036
+Bern,458301,589433
+Luzern,132843,146519
+Uri,14505,19700
+Schwyz,44168,55385
+Obwalden,13799,15260
+Nidwalden,11339,13070
+Glarus,30213,32349
+Zug,17461,25093
+Fribourg,99891,127951
+Solothurn,69674,100762
+Basel-Stadt,29698,112227
+Basel-Land,47885,68497
+Schaffhausen,35300,41514
+Appenzell A.-Rh.,43621,55281
+Appenzell I.-Rh.,11272,13499
+St. Gallen,169625,250285
+Graubünden,89895,104520
+Aargau,199852,206498
+Thurgau,88908,113221
+Tessin,117759,138638
+Vaud,199575,281379
+Valais,81559,114438
+Neuchâtel,70753,126279
+Genève,64146,132609
+CSV-Datei herunterladen
+
+Kontrolle der Datenqualität: Die Summen aller 25 Einträge stimmen für beide Jahre exakt mit den in der historischen Tabelle ausgewiesenen Schweizer Gesamtbevölkerungen überein:
+
+1850: 2'392'740
+
+1900: 3'315'443
+
+Es sind keine fehlenden Werte vorhanden. Bei der vergrösserten Sichtprüfung und dem Abgleich der Summen ergaben sich keine verbleibenden Unsicherheiten. Die historischen Kantonsbezeichnungen wurden beibehalten.]
 
 **Datei der Erstextraktion:** [Pfad/Dateiname]
 
