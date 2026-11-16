@@ -226,7 +226,59 @@ Fazit: Die erneut geprüfte CSV ist mit der ersten Version vollständig identisc
 
 > Erstelle ein vollständig ausführbares Jupyter Notebook für Visual Studio Code, das die bereitgestellten Bevölkerungsdaten für 1850 und 1900 sowie geeignete historische Kantonsgeodaten verarbeitet. Berechne die absolute und prozentuale Bevölkerungsveränderung je Kanton und erstelle eine wissenschaftlich nachvollziehbare Karte zur Leitfrage. Nutze dokumentierte Python-Bibliotheken, begründe die kartographischen Entscheidungen und ergänze Quellenangaben. Gib die benötigten Dateien und Abhängigkeiten an. Nimm keine nicht belegten historischen Daten an und kennzeichne Unsicherheiten.
 
-**Vollständige Antwort / erster Code der KI:** [Datei / Commit / unveränderte Ausgabe]
+**Vollständige Antwort / erster Code der KI:** [Für die Karte lässt sich eine geeignete historische Geodatenquelle nachweisen: Das Bundesamt für Statistik (BFS) stellt generalisierte administrative Grenzen der Schweiz ab 1850 bereit, einschliesslich der Kantonsgebiete. Die Generalisierungsstufe K4 ist für schweizweite thematische Karten vorgesehen. 
+Portal Statistik Schweiz+1
+
+
+Ich verwende deshalb das historische Grenzjahr 1900 als räumliche Grundlage, nicht die heutigen Kantonsgrenzen. Die Karte soll die Leitfrage beantworten:
+
+Wie unterschiedlich entwickelte sich die Wohnbevölkerung in den Schweizer Kantonen zwischen 1850 und 1900, gemessen an der relativen und absoluten Bevölkerungsveränderung?
+
+Dabei werden die 25 historischen Kantone und Halbkantone getrennt behandelt. Der erst 1979 entstandene Kanton Jura wird nicht rückwirkend als eigener Kanton ausgewiesen.
+Fertiges Jupyter-Notebook für Visual Studio Code
+Gesamtes Projekt herunterladen (ZIP)
+
+Notebook, Bevölkerungsdaten, historische Tabellenabbildung, Abhängigkeiten und Dokumentation
+
+
+
+Jupyter-Notebook (.ipynb)
+
+Vollständiger Python-Code mit 19 Notebook-Zellen
+
+
+Installationsanleitung und Methodik (README)
+
+
+Python-Abhängigkeiten (requirements.txt)
+
+
+Bereits berechnete Bevölkerungsveränderungen (CSV)
+
+
+
+Berechnete Eckwerte
+Schweiz 1850–1900
++38,56 %
+
+Zusätzliche Personen
+922.703
+
+Analysierte Einheiten
+25
+
+
+Das Notebook erstellt beim Ausführen eine Karte mit zwei Teilansichten, eine nach prozentualer und eine nach absoluter Bevölkerungsveränderung. Es exportiert PNG, SVG, CSV, GeoPackage und Metadaten mit Prüfsummen.
+Wichtige Einschränkung
+Die authentischen historischen Geodaten konnten hier nicht heruntergeladen und die endgültige historische Karte deshalb noch nicht verifiziert werden. Das Notebook enthält den automatischen Abruf und eine dokumentierte manuelle Alternative über das BFS.
+
+Bei fehlender oder nicht eindeutig zuordenbarer Geometrie bricht es kontrolliert ab. Es erzeugt keine Karte mit unbelegten Ersatzgrenzen.
+
+Ausserdem widersprechen sich die Nutzungsangaben der BFS-Produktseite und des Geodatenkatalogs; diese Unsicherheit ist dokumentiert. 
+Portal Statistik Schweiz+1
+
+
+Prüfstatus: Die CSV-Berechnungen, Summenkontrollen und Python-Syntax sind geprüft. Auch der technische Ablauf von räumlichem Join, Kartierung und Export wurde mit ausdrücklich synthetischen Testgeometrien erfolgreich getestet. Die historische Interpretation bleibt an die tatsächlichen BFS-Geodaten und die ausgewiesenen Quellenunsicherheiten gebunden.]
 
 **Erstes Notebook:** [Pfad]
 
