@@ -307,7 +307,7 @@ Prüfstatus: Die CSV-Berechnungen, Summenkontrollen und Python-Syntax sind gepr�
 
 **Abschliessender Kontrollauftrag (exakten Wortlaut einfügen):**
 
-[Hier Prompt eintragen, z. B. zur Überprüfung der Daten, historischen Grenzen, Lesbarkeit und Quellenangaben.]
+[Die im Chat eingebettete Zip Datei lässt sich nicht öffnen, bitte generiere diese erneut um die Erstellung der Karte zu ermöglichen, Kontrolliere bitte zusätzlich ob die Visualisierung unter Berücksichtigung kartographischer Qualitätsansprüche akzeptabel ist, und nenne benötigte Überarbeitungsschritte falls notwendig.]
 
 **Vollständige Antwort der KI:**
 
