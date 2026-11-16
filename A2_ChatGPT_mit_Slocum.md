@@ -221,7 +221,48 @@ Fazit: Der ursprüngliche Datensatz kann unverändert weiterverwendet werden. So
 
 > Erstelle auf Grundlage der zuvor extrahierten Bevölkerungszahlen eine Karte, die die räumlichen Muster und Unterschiede in der Bevölkerungsentwicklung der Schweizer Kantone zwischen 1850 und 1900 sichtbar macht. Entscheide möglichst eigenständig über den geeigneten kartographischen Aufbau. Dokumentiere die verwendeten Datenquellen, Arbeitsschritte und gegebenenfalls den erstellten Code. Weise auf Unsicherheiten hin.
 
-**Antwort der KI und entstandene Dateien:** [Originaltext / Pfade]
+**Antwort der KI und entstandene Dateien:** [Die Karte zur Bevölkerungsentwicklung der Schweizer Kantone zwischen 1850 und 1900 ist erstellt. Sie zeigt sowohl das relative Wachstum in Prozent als auch die absoluten Bevölkerungszuwächse.
+
+
+
+Karte als PDF herunterladen
+
+Druckfähige Vektorgrafik
+
+Interaktive Karte öffnen
+
+HTML mit Detailwerten je Kanton
+
+Gesamtes Projekt herunterladen
+
+Karten, Daten, Code und Dokumentation
+
+
+Kartographischer Aufbau
+Ich habe eine kombinierte Symbolkarte gewählt: Die Farbe der Kreise zeigt die prozentuale Bevölkerungsentwicklung, während ihre Fläche proportional zum absoluten Zuwachs ist. Damit werden die beiden unterschiedlichen Aspekte des Wachstums vergleichbar.
+
+Die Symbole liegen näherungsweise an den Kantonshauptorten. Es handelt sich nicht um eine Choroplethenkarte mit historischen Kantonsgrenzen. Diese Entscheidung vermeidet insbesondere, die heutigen Grenzen des erst 1979 entstandenen Kantons Jura fälschlich auf die Daten von 1900 zu übertragen. 
+hls-dhs-dss.ch
+
+Zentrale Ergebnisse
+Gesamtschweizerisches Wachstum
++38,6 %
+
+Zusätzliche Einwohner
+922.703
+
+
+Besonders auffällig sind Basel-Stadt mit dem höchsten relativen Wachstum (+277,9 %) und Zürich mit dem größten absoluten Zuwachs (+180.338 Personen). Aargau verzeichnete dagegen lediglich +3,3 %.
+Dokumentation und Reproduzierbarkeit
+Die Verarbeitungsschritte, Quellen, Berechnungsformeln, Klassengrenzen und Unsicherheiten sind vollständig dokumentiert:
+
+Methodik und Quellen (Markdown) · Python-Quellcode · Erweiterte CSV-Daten · SVG-Vektorkarte
+
+Die wesentlichen Quellen sind die historische Originaltabelle aus dem Gespräch, das beigefügte Lehrbuch Thematic Cartography and Geovisualization für die kartographische Methodik und Natural Earth für den generalisierten Landesumriss. 
+naturalearthdata.com
+
+
+Wichtige Einschränkung: Die Karte zeigt kantonale Gesamtwerte an geografischen Referenzpunkten, nicht die Verteilung der Bevölkerung innerhalb der Kantone. Die verwendeten Lagepunkte sind näherungsweise, und der Landesumriss entspricht keiner historischen Grenzrekonstruktion. Die Datenwerte wurden aus dem zuvor erstellten CSV unverändert übernommen; eine abweichende spätere Angabe für Schwyz ist in der Methodik dokumentiert]
 
 ### Beobachtungen zur Wirkung der Fachliteratur
 
