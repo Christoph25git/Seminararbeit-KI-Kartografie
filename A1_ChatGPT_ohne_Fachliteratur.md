@@ -3,12 +3,12 @@
 ## Allgemeine Informationen
 
 - **Versuchs-ID:** A1
-- **Datum und Uhrzeit:** [TT.MM.JJJJ, HH:MM, Zeitzone]
-- **Bearbeitende Person:** [optional]
+- **Datum und Uhrzeit:** [16.11.2026, 19:09, CET]
+- **Bearbeitende Person:** [Christoph Clemens]
 - **KI-System:** ChatGPT (OpenAI)
-- **Modell (genaue Anzeige):** [z. B. GPT-6; tatsächlich verwendete Bezeichnung eintragen]
-- **Tarif / Arbeitsumgebung:** [z. B. ChatGPT Plus]
-- **Chattyp / Isolation:** [temporärer Chat; Personalisierungseinstellungen; ausserhalb des Projekts]
+- **Modell (genaue Anzeige):** [GPT-6; high]
+- **Tarif / Arbeitsumgebung:** [ChatGPT Plus]
+- **Chattyp / Isolation:** [temporärer Chat]
 - **Aktivierte Funktionen:** [z. B. Dateianalyse, Python, Websuche, Bilderzeugung; tatsächliche Nutzung dokumentieren]
 - **Phase(n) der Kartenproduktionskette:** Datenextraktion, Datenaufbereitung, Kartenerstellung, Kontrolle
 - **Historische Leitfrage:** Welche räumlichen Muster und Unterschiede lassen sich in der Bevölkerungsentwicklung der Schweizer Kantone zwischen 1850 und 1900 erkennen?
@@ -25,10 +25,10 @@ Untersuchung, inwiefern ChatGPT die historischen Bevölkerungsdaten möglichst e
 
 ## Ausgangsbedingungen und Vergleichbarkeit
 
-- Gleiche historische Leitfrage und historische Datengrundlage wie in den anderen Versuchen: [ja/nein; Abweichungen]
-- Gleicher Ausgangs-Prompt wie in A1/A2 (soweit anwendbar): [ja/nein; Abweichungen]
+- Gleiche historische Leitfrage und historische Datengrundlage wie in den anderen Versuchen: [ja]
+- Gleicher Ausgangs-Prompt wie in A1/A2 (soweit anwendbar): [ja]
 - Zusätzliche Literatur bereitgestellt: Nein
-- Frühere Unterhaltung oder gespeicherte Erinnerung als Kontext verfügbar: [nein/ja/unklar]
+- Frühere Unterhaltung oder gespeicherte Erinnerung als Kontext verfügbar: [nein]
 - Manuelle Eingriffe vor der ersten Ausgabe: [keine / genau beschreiben]
 - Besonderheiten / Abweichungen vom Plan: [Eintrag]
 
