@@ -3,7 +3,7 @@
 ## Allgemeine Informationen
 
 - **Versuchs-ID:** A2
-- **Datum und Uhrzeit:** [TT.MM.JJJJ, HH:MM, Zeitzone]
+- **Datum und Uhrzeit:** [TT.MM.JJJJ, 20:04, Zeitzone]
 - **Bearbeitende Person:** [optional]
 - **KI-System:** ChatGPT (OpenAI)
 - **Modell (genaue Anzeige):** [z. B. GPT-6; tatsächlich verwendete Bezeichnung eintragen]
