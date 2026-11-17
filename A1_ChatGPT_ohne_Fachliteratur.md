@@ -235,7 +235,7 @@ Fazit: Die Karte zeigt, dass das Bevölkerungswachstum zwischen 1850 und 1900 r�
 
 ## Schritt 3 – Kontrolle und Überarbeitung
 
-**Kontrollauftrag / Prompt 3 (exakten Wortlaut einfügen):**
+**Überarbeitung / Prompt 3 (exakten Wortlaut einfügen):**
 
 [Im folgenden file befindet sich eine geoJSON Datei, welche die Kantonsgrenzen der Schweiz beinhaltet. Stand dieser ist der 01.01.1901. Generiere die Karte unter Berücksichtigung dieser erneut]
 
@@ -276,6 +276,14 @@ Für weitere Analysen stehen außerdem die Auswertungsdaten als CSV, das GeoJSON
 Wichtiger methodischer Hinweis: Die Karte verwendet einheitlich die Kantonsgrenzen vom 1. Januar 1901 für beide Bevölkerungsstände. Mögliche Grenzveränderungen seit 1850 wurden nicht separat berücksichtigt. Die zuvor dokumentierte Unsicherheit beim Wert für Uri 1850 bleibt bestehen.
 
 Damit liegt eine räumlich wesentlich präzisere Neufassung der ursprünglichen Symbolkarte vor, ohne die historischen Bevölkerungswerte zu verändern.]
+
+**Kontrollauftrag / Prompt 4 (exakten Wortlaut einfügen):**
+
+[Kontrolliere nun den gesamten Prozess erneut auf Fehler und vergewissere dich, dass deine kartografischen Elemente bewusst gewählt worden sind]
+
+**Vollständige Antwort der KI:**
+
+[]
 
 **Änderungen zwischen Erst- und Endfassung:**
 
