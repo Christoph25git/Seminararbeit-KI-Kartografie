@@ -311,7 +311,88 @@ Prüfstatus: Die CSV-Berechnungen, Summenkontrollen und Python-Syntax sind gepr�
 
 **Vollständige Antwort der KI:**
 
-[]
+[Ergebnis der erneuten Prüfung
+Das Projekt funktioniert mit den bereitgestellten Bevölkerungsdaten und der GeoJSON-Datei. Ich habe die bisherige ZIP-Datei in einen separaten Ordner entpackt und das Jupyter-Notebook vollständig erneut ausgeführt.
+Notebook-Ausführung
+ Erfolgreich
+
+Notebook-Zellen
+
+23 von 23
+
+Python-Codezellen mit Fehlern
+
+0 von 10
+
+Gültige Kantonsgeometrien
+
+25 von 25
+
+Korrekt verknüpfte Kantone
+
+25 von 25
+
+PNG, SVG, CSV und GeoPackage
+
+Erfolgreich erstellt
+
+
+Die Bevölkerungssummen stimmen ebenfalls: 2.392.740 Einwohner 1850, 3.315.443 Einwohner 1900, entsprechend einer Zunahme um 922.703 Personen bzw. 38,56 %.
+
+Bei der Dokumentationsprüfung habe ich jedoch einen konkreten Fehler gefunden: Ein älterer README-Abschnitt behauptet noch, die Karten seien ausschliesslich mit synthetischen Geometrien getestet worden. Das ist inzwischen überholt. Ausserdem sind zwei Abschnitte doppelt nummeriert. Ich korrigiere diese Widersprüche und ergänze einen reproduzierbaren Prüfbericht.
+Überarbeitete und geprüfte Projektfassung
+Geprüftes Gesamtprojekt herunterladen (ZIP)
+
+2,1 MB · 23 Dateien · ZIP-Integrität und 22 Datei-Prüfsummen erfolgreich kontrolliert
+
+
+
+Aktualisiertes Jupyter-Notebook
+
+Überarbeitete README.md
+
+Wissenschaftlicher und technischer Prüfbericht
+
+Automatisches Prüfskript (projektcheck.py)
+
+
+Kartographische Bewertung
+
+
+
+Die überarbeitete Karte kannst du hier einsehen:
+Hauptkarte und Balkendiagramm (PNG)
+
+Detailkarten für kleine Kantone (PNG)
+
+Gestaltungselement	Bewertung
+Choroplethenkarte für prozentuale Veränderung	Geeignet
+Balkendiagramm für absolute Veränderung	Geeignet
+Sequentielle Viridis-Farbskala	Geeignet
+Sechs dokumentierte Farbklassen	Verbessert
+Detailkarten kleiner Kantone	Sinnvoll
+Nordpfeil, Massstabsleiste und Projektion	Technisch korrekt
+Quellen und Unsicherheiten	Dokumentiert, aber teilweise noch zu vervollständigen
+
+Die BFS-Dokumentation bezeichnet K4 ausdrücklich als geeignete Generalisierungsstufe für schweizweite thematische Karten. 
+Applikation der Schweizer Gemeinden
+
+Prüfung der README
+Die Anleitung ist nun für die praktische Weitergabe grundsätzlich vollständig. Sie enthält separate Installationsschritte für Windows, macOS und Linux, eine Miniforge-/Conda-Alternative, die Kernel-Auswahl in Visual Studio Code, Fehlersuche und die Erklärung aller Ein- und Ausgabedateien. Die Vorgehensweisen entsprechen den dokumentierten Grundlagen von VS Code und GeoPandas. 
+code.visualstudio.com+1
+
+
+Für einen zusätzlichen technischen Selbsttest im Projektverzeichnis kannst du nach Installation der Abhängigkeiten Folgendes ausführen:
+python projektcheck.py
+
+
+Das Skript kontrolliert die Ausgangsdaten, sämtliche Berechnungen, die Geometrien und die vorhandenen Ausgabedateien. Die Prüfung mit dem beigelegten Datensatz wurde erfolgreich durchgeführt.
+Verbleibende Einschränkungen
+Für eine wissenschaftliche Veröffentlichung empfehle ich noch drei abschliessende Arbeiten: die amtliche Provenienz der hochgeladenen GeoJSON-Datei unabhängig belegen, die vollständige bibliographische Herkunft der historischen Bevölkerungstabelle ergänzen und die Schriftgrössen der Karte im tatsächlichen Druck- oder Präsentationsformat kontrollieren.
+
+Zudem wurde die vollständige Ausführung unter Linux getestet, nicht aber die Installation auf eigenständigen Windows- und macOS-Rechnern. Der automatische Online-Geodatendownload ist ebenfalls nicht abschliessend getestet; für die mitgelieferte GeoJSON-Datei ist er nicht erforderlich.
+
+Gesamturteil: Das Projekt ist mit den gegebenen Dateien technisch funktionsfähig, die überarbeitete Visualisierung ist für eine wissenschaftliche Überblicksdarstellung geeignet und die README-Anleitung ist für die eigenständige Nutzung ausreichend. Die verbleibenden Punkte betreffen vor allem die historische Quellenabsicherung und die endgültige Publikationsgestaltung.]
 
 **Änderungen zwischen Erst- und Endfassung:**
 
