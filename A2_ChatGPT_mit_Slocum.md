@@ -274,13 +274,18 @@ Wichtige Einschränkung: Die Karte zeigt kantonale Gesamtwerte an geografischen 
 
 ## Schritt 3 – Kontrolle und Überarbeitung
 
-**Kontrollauftrag / Prompt 3 (exakten Wortlaut einfügen):**
+**KÜberarbeitung / Prompt 3 (exakten Wortlaut einfügen):**
 
-[Hier Prompt eintragen, z. B. zur Überprüfung der Daten, historischen Grenzen, Lesbarkeit und Quellenangaben.]
+[Im folgenden file befindet sich eine geoJSON Datei, welche die Kantonsgrenzen der Schweiz beinhaltet. Stand dieser ist der 01.01.1901. Generiere die Karte unter Berücksichtigung dieser erneut]
 
 **Vollständige Antwort der KI:**
 
-[Hier unverändert einfügen oder verlinken.]
+[Hier ist leider der Chat gecrashed nach Speicherung der neuen Outputs. Diese befinden sich im Ordner von A2 unter Output 4]
+
+**Kontrolle / Prompt 4 (exakten Wortlaut einfügen):**
+
+[Der Chat mit ChatGPT crashte vor Durchführung der Kontrolle. Da es sich um einen temporären Chat handelte ist dieser leider nicht mehr verfügbar.]
+
 
 **Änderungen zwischen Erst- und Endfassung:**
 
