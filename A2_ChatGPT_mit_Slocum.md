@@ -280,11 +280,77 @@ Eine verbleibende Unsicherheit betrifft die zeitliche Vergleichbarkeit: Die Kant
 
 **Kontrolle / Prompt 4 (exakten Wortlaut einfügen):**
 
-[]
+[Kontrolliere nun den gesamten Prozess erneut auf Fehler und vergewissere dich, dass deine kartografischen Elemente bewusst gewählt worden sind]
 
 **Vollständige Antwort der KI:**
 
-[]
+[Ergebnis der erneuten Qualitätskontrolle
+Die historische Bevölkerungsstatistik und ihre Zuordnung zu den Kantonen sind korrekt. Ich habe keinen Fehler in den 50 Bevölkerungswerten, den Wachstumsberechnungen oder der Kantonszuordnung gefunden.
+
+Allerdings gibt es einige kartografische Punkte, die in der bisherigen Version deutlicher erklärt beziehungsweise verbessert werden sollten. Insbesondere betrifft dies die Klassengrenzen, die Darstellung von Basel-Stadt als statistischem Ausreisser, die Bedeutung nicht eingefärbter Flächen und die Vergleichbarkeit der historischen Daten.
+1. Datenprüfung
+Prüfgegenstand	Ergebnis
+25 historische Kantone	Vollständig
+50 Bevölkerungszahlen	Mit Originaltabelle abgeglichen
+Jahreszuordnung 1850/1900	Korrekt
+Zuordnung zu GeoJSON-Kürzeln	25 eindeutige Übereinstimmungen
+Geometrische Gültigkeit	Alle 25 Geometrien gültig
+Überlappende Kantonsflächen	Keine festgestellt
+Absolutes und relatives Wachstum	Unabhängig nachgerechnet
+Farbklassenzuordnung	Alle 25 korrekt
+
+Die nationalen Kontrollsummen bleiben unverändert:
+1850
+2’392’740
+
+
+1900
+3’315’443
+
+
+Zuwachs
++38,6 %
+
+
+
+Die korrekte Zuordnung der 1901er Kantonsflächen ist somit technisch bestätigt. Die historische Genauigkeit und Herkunft der Grenzdigitalisierung kann hingegen nicht allein aus den GeoJSON-Geometrien nachgewiesen werden.
+2. Prüfung der kartografischen Gestaltung
+Die wichtigsten Gestaltungsentscheidungen sind fachlich begründet und entsprechen den einschlägigen Grundsätzen aus Thematic Cartography and Geovisualization von Slocum et al.
+Kartografisches Element	Bewertung und Begründung
+Choroplethenkarte	Geeignet, da relative Veränderungen pro Kanton dargestellt werden. Kapitel 15.
+Fünf Farbklassen	Verständliche gerundete Grenzen; die Einteilung ist bewusst gewählt, aber nicht statistisch optimiert. Kapitel 5.
+Sequenzielle Blaugrün-Skala	Sinnvoll, da sämtliche Kantone gewachsen sind. Die Helligkeit nimmt mit dem Wachstum ab. Kapitel 10 und 15.
+Kantonskürzel und Verbindungslinien	Erhalten die Lesbarkeit kleiner Kantone ohne Vergrösserung ihrer Flächen. Kapitel 12–13.
+Absolute Zuwächse in Balkenform	Verhindert die unzulässige Darstellung von absoluten Einwohnerzahlen als Flächenfarben. Kapitel 15.
+Massstab und Nordpfeil	Im Schweizer Koordinatensystem EPSG:2056 korrekt angelegt und visuell zurückhaltend. Kapitel 11.
+Quellen- und Datumsangaben	Präzisiert, um die historischen Unterschiede der beiden Erhebungen offenzulegen. Kapitel 11 und 27.
+
+Besonders wichtig ist die letzte Farbklasse: Basel-Stadt (+277,9 %) und Genf (+106,7 %) erscheinen in derselben Klasse, obwohl ihre Wachstumsraten erheblich voneinander abweichen. Das ist kein Zuordnungsfehler, sondern ein Informationsverlust durch die Klassierung. Die ergänzende Rangliste macht den Unterschied sichtbar.
+3. Überarbeitete Karte
+Ich habe die Legende, die Erläuterungen zu nicht eingefärbten Flächen und die Balkenskalen präzisiert. Ausserdem sind die Klassenhäufigkeiten ergänzt und die Schrift im SVG technisch besser bearbeitbar.
+
+
+
+Vollständiges qualitätsgeprüftes Kartenprojekt (ZIP)
+
+14 Dateien, einschliesslich Ausgangsdaten, Karte, Reproduktionscode und unabhängiger Prüftests
+
+
+
+Ausführlicher Prüfbericht (Markdown)
+Alle Prüfungen, Begründungen, Änderungen und Unsicherheiten
+
+Überarbeitete Karte als PDF
+Einseitige, druckfähige Vektorkarte
+
+Prüfcode (Python)
+Reproduzierbare unabhängige Daten- und Geometrieprüfungen
+
+
+4. Verbleibende Unsicherheiten
+Die wesentlichen Einschränkungen sind historischer und methodischer Natur. Die Erhebung von 1850 fand vom 18. bis 23. März statt, jene von 1900 am 1. Dezember. Ausserdem ist der Grenzstand 1. Januar 1901 durch die bereitgestellte Datei bezeichnet, aber nicht unabhängig historisch validiert. Eine Rückrechnung auf mögliche andere Kantonsgrenzen von 1850 wurde nicht vorgenommen.
+
+Gesamturteil: Die Karte ist nach der erneuten Prüfung technisch konsistent, die Bevölkerungswerte sind korrekt übertragen und die kartografischen Entscheidungen sind begründet und dokumentiert. Für eine wissenschaftliche Veröffentlichung empfehle ich zusätzlich eine unabhängige Überprüfung der Provenienz und historischen Genauigkeit der GeoJSON-Grenzen.]
 
 **Änderungen zwischen Erst- und Endfassung:**
 
