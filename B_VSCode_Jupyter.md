@@ -4,18 +4,18 @@
 
 - **Versuchs-ID:** B
 - **Datum und Uhrzeit:** [16.11.2026, 20:12, CET]
-- **Bearbeitende Person:** [optional]
+- **Bearbeitende Person:** [Christoph Clemens]
 - **KI-System:** ChatGPT (OpenAI)
-- **Modell (genaue Anzeige):** [z. B. GPT-6; tatsächlich verwendete Bezeichnung eintragen]
-- **Tarif / Arbeitsumgebung:** [z. B. ChatGPT Plus]
-- **Chattyp / Isolation:** [temporärer Chat; Personalisierungseinstellungen; ausserhalb des Projekts]
-- **Aktivierte Funktionen:** [z. B. Dateianalyse, Python, Websuche, Bilderzeugung; tatsächliche Nutzung dokumentieren]
+- **Modell (genaue Anzeige):** [GPT-6]
+- **Tarif / Arbeitsumgebung:** [ChatGPT Plus]
+- **Chattyp / Isolation:** [temporärer Chat]
+- **Aktivierte Funktionen:** [keine weiteren Einschränkungen]
 - **Phase(n) der Kartenproduktionskette:** Datenextraktion, Datenaufbereitung, Kartenerstellung, Kontrolle
 - **Historische Leitfrage:** Welche räumlichen Muster und Unterschiede lassen sich in der Bevölkerungsentwicklung der Schweizer Kantone zwischen 1850 und 1900 erkennen?
 - **Historische Quelle:** *Statistisches Jahrbuch der Schweiz* (1901), S. 5
-- **Quelldatei / Bildausschnitt:** [Pfad/Dateiname]
-- **Geodaten (Gebietsstand / Herkunft):** [Datensatz, Jahr, Version, Download-Adresse]
-- **Weitere Ausgangsdaten:** [Dateien, Versionen]
+- **Quelldatei / Bildausschnitt:** [<img width="686" height="949" alt="Ausgangsbildausschnitt_KI_Geschichte" src="https://github.com/user-attachments/assets/46162644-44cf-45be-9eb7-0bee80efc901" />]
+- **Geodaten (Gebietsstand / Herkunft):** [Gemeindestand, 01.01.1900, (https://www.agvchapp.bfs.admin.ch/de/boundaries?SnapshotDate=01.01.1900&Unit=Cantons)]
+- **Weitere Ausgangsdaten:** Keine
 - **Verwendete Prompts und Dateien archiviert unter:** [Pfad]
 - **Erlaubte Korrekturrunden (vorab festgelegt):** [Anzahl und Definition]
 
