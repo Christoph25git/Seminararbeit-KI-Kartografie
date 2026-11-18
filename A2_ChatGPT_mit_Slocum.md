@@ -16,7 +16,7 @@
 - **Quelldatei / Bildausschnitt:** [<img width="686" height="949" alt="Ausgangsbildausschnitt_KI_Geschichte" src="https://github.com/user-attachments/assets/2137d331-aa8e-4ab2-a99f-1b6ab2c0c1fe" />
 ]
 - **Geodaten (Gebietsstand / Herkunft):** [Gemeindestand, 01.01.1901, (https://www.agvchapp.bfs.admin.ch/de/boundaries?SnapshotDate=01.01.1901&Unit=Cantons)]
-- **Weitere Ausgangsdaten:** [keine]
+- **Weitere Ausgangsdaten:** [Slocum et al.]
 - **Verwendete Prompts und Dateien archiviert unter:** [Pfad]
 - **Erlaubte Korrekturrunden (vorab festgelegt):** [Anzahl und Definition]
 
