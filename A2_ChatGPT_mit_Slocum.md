@@ -3,10 +3,10 @@
 ## Allgemeine Informationen
 
 - **Versuchs-ID:** A2
-- **Datum und Uhrzeit:** [TT.MM.JJJJ, 20:04, Zeitzone]
+- **Datum und Uhrzeit:** [16.11.2026, 20:04, CET]
 - **Bearbeitende Person:** [Christoph Clemens]
 - **KI-System:** ChatGPT (OpenAI)
-- **Modell (genaue Anzeige):** [GPT-6]
+- **Modell (genaue Anzeige):** [GPT-6, high]
 - **Tarif / Arbeitsumgebung:** [ChatGPT Plus]
 - **Chattyp / Isolation:** [temporärer Chat]
 - **Aktivierte Funktionen:** [keine weiteren Einschränkungen]
@@ -18,7 +18,7 @@
 - **Geodaten (Gebietsstand / Herkunft):** [Gemeindestand, 01.01.1901, (https://www.agvchapp.bfs.admin.ch/de/boundaries?SnapshotDate=01.01.1901&Unit=Cantons)]
 - **Weitere Ausgangsdaten:** [Slocum et al.]
 - **Verwendete Prompts und Dateien archiviert unter:** [Pfad]
-- **Erlaubte Korrekturrunden (vorab festgelegt):** [Anzahl und Definition]
+- **Erlaubte Korrekturrunden (vorab festgelegt):** [Keine vorab festgelegte maximale Anzahl von Korrekturrunden dokumentiert]
 
 ## Ziel des Versuchs
 
@@ -26,19 +26,18 @@ Untersuchung, ob sich die kartographische Qualität der möglichst eigenständig
 
 ## Ausgangsbedingungen und Vergleichbarkeit
 
-- Gleiche historische Leitfrage und historische Datengrundlage wie in den anderen Versuchen: [ja/nein; Abweichungen]
-- Gleicher Ausgangs-Prompt wie in A1/A2 (soweit anwendbar): [ja/nein; Abweichungen]
+- Gleiche historische Leitfrage und historische Datengrundlage wie in den anderen Versuchen: [ja]
+- Gleicher Ausgangs-Prompt wie in A1/A2 (soweit anwendbar): [ja]
 - Zusätzliche Literatur bereitgestellt: Ja: Slocum et al., *Thematic Cartography and Geovisualization* (2022).
-- Frühere Unterhaltung oder gespeicherte Erinnerung als Kontext verfügbar: [nein/ja/unklar]
-- Manuelle Eingriffe vor der ersten Ausgabe: [keine / genau beschreiben]
-- Besonderheiten / Abweichungen vom Plan: [Eintrag]
+- Frühere Unterhaltung oder gespeicherte Erinnerung als Kontext verfügbar: [nein]
+- Manuelle Eingriffe vor der ersten Ausgabe: [keine]
+- Besonderheiten / Abweichungen vom Plan: [KI wählte zunächst eine Kreissymbolkarte, Nach Bereitstellung der Kantonsgeometrie wurde eine flächenbezogene Darstellung erstellt]
 
 ## Zusätzliche Fachliteratur – nur in A2
 
 - **Vollständiger Titel / Ausgabe:** *Thematic Cartography and Geovisualization*, 4. Auflage, Slocum et al., 2022
-- **Bereitgestelltes Material:** [gesamtes PDF / ausgewählte Kapitel oder Seiten – präzise dokumentieren]
-- **Dateiname / Umfang:** [Datei, Seitenumfang]
-- **Zeitpunkt der Bereitstellung:** [vor dem ersten fachlichen Prompt / anderer Zeitpunkt]
+- **Bereitgestelltes Material:** [gesamtes PDF]
+- **Zeitpunkt der Bereitstellung:** [vor der Kartenerstellung, nach der Datenextraktion]
 - **Instruktion zur Nutzung der Literatur (exakter Wortlaut):**
 
 > Berücksichtige bei der Erstellung der Karte die zusätzlich bereitgestellte kartographische Fachliteratur. Triff deine Gestaltungsentscheidungen unter Einbezug der darin beschriebenen Prinzipien und dokumentiere, welche davon du angewendet hast.
@@ -98,7 +97,7 @@ Die Zeile «Schweiz – Suisse» wurde weggelassen, da sie keinen einzelnen Kant
 
 ]
 
-**Datei der Erstextraktion:** [Output 1]
+**Datei der Erstextraktion:** [[Wohnbevoelkerung_Schweizer_Kantone_1850_1900.csv](https://github.com/user-attachments/files/35060537/Wohnbevoelkerung_Schweizer_Kantone_1850_1900.csv)]
 
 **Prompt 2 – Eigenkontrolle (Wortlaut unverändert dokumentieren)**
 
@@ -145,29 +144,32 @@ Prüfumfang, Gesamtsummen und Änderungsdokumentation
 
 Fazit: Der ursprüngliche Datensatz kann nach der erneuten Sichtprüfung unverändert weiterverwendet werden.]
 
-**Datei nach Eigenkontrolle:** [Output 2]
+**Datei nach Eigenkontrolle:** [[Wohnbevoelkerung_Schweizer_Kantone_1850_1900_geprueft.csv](https://github.com/user-attachments/files/35060569/Wohnbevoelkerung_Schweizer_Kantone_1850_1900_geprueft.csv)]
 
 ### Eigene Überprüfung der Datenextraktion
 
-- **Anzahl erwarteter Kantonszeilen:** [n25]
+- **Anzahl erwarteter Kantonszeilen:** [25]
 - **Korrekt extrahierte Einzelwerte:** [50/50]
-- **Fehlerhafte Einzelwerte:** [NA]
-- **Fehlende / unsichere Werte:** [NA]
-- **Von der KI selbst korrigierte Fehler:** [NA]
-- **Neu entstandene Fehler bei der Kontrolle:** [NA]
-- **Eigene manuelle Korrekturen:** [NA]
-- **Abgleich mit manuell überprüftem Referenzdatensatz:** [Pfad und Ergebnis]
-- **Besonderheiten historischer Kantonsbezeichnungen und Gebietsstände:** [Befund]
+- **Fehlerhafte Einzelwerte:** [0]
+- **Fehlende / unsichere Werte:** [0 / eine dokumentierte Unsicherheit bei Uri 1850 (14505)]
+- **Von der KI selbst korrigierte Fehler:** [0]
+- **Neu entstandene Fehler bei der Kontrolle:** [0]
+- **Eigene manuelle Korrekturen:** [0]
+- **Abgleich mit manuell überprüftem Referenzdatensatz:** [[Überprüfung Datenextraktion.xlsx](https://github.com/user-attachments/files/35060642/Uberprufung.Datenextraktion.xlsx)]
+- **Besonderheiten historischer Kantonsbezeichnungen und Gebietsstände:** [Kanton Jura existierte zu diesem Zeitpunkt noch nicht]
 
 ## Schritt 2 – Datenaufbereitung und kartographische Umsetzung
 
-- **Verwendeter Datensatz für die Karte:** [unveränderter KI-Datensatz / selbst geprüfter Referenzdatensatz; begründen]
-- **Berechnung der Bevölkerungsentwicklung:** [absolute / prozentuale Veränderung; Formel und Code/Schritte]
-- **Verwendung historischer Kantonsgrenzen:** [Gebietsstand, Quelle, Umgang mit Jura etc.]
-- **Gewählte Kartenart:** [z. B. Choroplethenkarte]
-- **Kartographische Entscheidungen:** [Klassenbildung, Farbskala, Beschriftung, Legende, Quellenangabe]
-- **Zwischenergebnisse:** [Dateipfade]
-- **Fehler / Probleme und Umgang damit:** [chronologisch dokumentieren]
+- **Verwendeter Datensatz für die Karte:** [unveränderter KI-Datensatz ]
+- **Berechnung der Bevölkerungsentwicklung:** [Absolute Veränderung: Bevölkerung 1900 − Bevölkerung 1850. Relative Veränderung: (Bevölkerung 1900 − Bevölkerung 1850) / Bevölkerung 1850 × 100]
+- **Verwendung historischer Kantonsgrenzen:** [keine, danach Bereitstellung Verknüpfung mit GeoJSON der Geometrien von 01.01.1901]
+- **Gewählte Kartenart:** [Erste Fassung: Kreissymbolkarte mit relativer Veränderung als Farbe und absolutem Zuwachs als Kreisfläche sowie ergänzender Rangfolge. Zweite Fassung: Choroplethenkarte mit zwei Ranglisten für relative und absolute Veränderungen. Endfassung: Überarbeitete Choroplethenkarte mit ergänzenden Ranglisten, präzisierter Legende, Massstabsleiste und Nordpfeil.]
+- **Kartographische Entscheidungen:** [Die KI verwendete fünf manuell festgelegte Klassen: unter 20 %, 20–40 %, 40–60 %, 60–100 % und mindestens 100 %. Die Klassen enthalten 9, 6, 6, 2 und 2 Kantone. Als Farbgebung wurde eine sequenzielle Blaugrünskala gewählt. Kantonskürzel, versetzte Beschriftungen, zwei Ranglisten der jeweils fünf grössten Zuwächse sowie Massstabsleiste und Nordpfeil ergänzen die Darstellung. Die KI begründete diese Entscheidungen unter Bezugnahme auf Slocum et al.]
+- **Zwischenergebnisse:** [Erstfassung:<img width="3440" height="2140" alt="karte_schweiz_bevoelkerungsentwicklung_1850_1900" src="https://github.com/user-attachments/assets/65d761b8-bb46-4b79-a79a-286345ca89d1" />
+ ; Zweitfassung:<img width="3717" height="2362" alt="schweiz_kantone_bevoelkerungsentwicklung_1850_1900_grenzen_1901" src="https://github.com/user-attachments/assets/cdbac495-763d-4c98-abc9-c00f8e124c84" />
+ ; Endfassung:[schweiz_kantone_bevoelkerungsentwicklung_1850_1900_grenzen_1901.pdf](https://github.com/user-attachments/files/35060774/schweiz_kantone_bevoelkerungsentwicklung_1850_1900_grenzen_1901.pdf)
+]
+- **Fehler / Probleme und Umgang damit:** [Die erste Kartenversion verwendete nur angenäherte Positionen der Kantonshauptorte. Nach der Bereitstellung der historischen Kantonsgeometrien konnte die KI eine flächenbezogene Darstellung erstellen. Die abschliessende Qualitätskontrolle führte insbesondere zu präziseren Legendenangaben, Erläuterungen zu nicht eingefärbten Flächen, ergänzten Klassenhäufigkeiten und einer genaueren Dokumentation historischer Unsicherheiten.]
 
 **Prompt zur Kartenerstellung (gleicher Wortlaut wie A1 + Promptergänzung zur Berücksichtigung der Literatur):**
 
@@ -228,11 +230,21 @@ Die berechneten Kantonswerte und die nationalen Gesamtsummen wurden nochmals gep
 
 ### Beobachtungen zur Wirkung der Fachliteratur
 
-- **Von der KI ausdrücklich genannte Prinzipien aus Slocum et al.:** [Liste, möglichst mit Seitenbezug]
-- **Sichtbar umgesetzte Gestaltungsprinzipien:** [Liste]
-- **Genannte, aber nicht umgesetzte Prinzipien:** [Liste]
-- **Unterschiede zu A1 bei gleicher Aufgabenstellung:** [Liste]
-- **Alternative Erklärung für Unterschiede (Variabilität der KI):** [Eintrag]
+- **Von der KI ausdrücklich genannte Prinzipien aus Slocum et al.:** [Die KI verwies auf die Standardisierung von Daten für Choroplethenkarten (Kap. 15), sequenzielle Farbskalen (Kap. 10 und 15), Klassifizierung (Kap. 5), proportionale Symbole (Kap. 18), visuelle Hierarchie (Kap. 13), Kartenelemente und Typografie (Kap. 11–12) sowie die Darstellung und Dokumentation von Unsicherheiten (Kap. 27). Die genauen Seitenverweise sind in [methodik_quellen_und_unsicherheiten.md](https://github.com/user-attachments/files/35060797/methodik_quellen_und_unsicherheiten.md)
+ dokumentiert.]
+- **Sichtbar umgesetzte Gestaltungsprinzipien:** [Die Endfassung verwendet relative Bevölkerungsveränderungen als Choroplethenvariable, eine sequenzielle Farbskala, klar bezeichnete Klassenintervalle, eine visuelle Hierarchie sowie ergänzende Balkengrafiken zur Darstellung von Extremwerten und absoluten Veränderungen. Ausserdem sind Massstabsleiste, Nordpfeil, Kantonsbeschriftungen und Hinweise auf historische Unsicherheiten vorhanden.]
+- **Genannte, aber nicht umgesetzte Prinzipien:** [Die Klassengrenzen wurden nicht durch ein statistisches Optimierungsverfahren bestimmt, sondern anhand gerundeter Werte festgelegt. Die Farbgestaltung wurde nicht mit einem formellen Test auf Barrierefreiheit überprüft. Die historische Genauigkeit der Kantonsgrenzen wurde ebenfalls nicht unabhängig bestätigt. Diese Punkte sind Einschränkungen der Umsetzung und nicht unbedingt Verstösse gegen die Fachliteratur.]
+- **Unterschiede zu A1 bei gleicher Aufgabenstellung:** | Gestaltungsentscheidung | A1 | A2 |
+|---|---|---|
+| Erste Kartenfassung | Kreissymbolkarte | Kreissymbolkarte |
+| Kartentyp der Endfassung | Choroplethenkarte + Balkendiagramm | Choroplethenkarte + zwei Ranglisten |
+| Klassengrenzen | 15 / 30 / 50 / 100 % | 20 / 40 / 60 / 100 % |
+| Klassenhäufigkeiten | 4 / 10 / 7 / 2 / 2 | 9 / 6 / 6 / 2 / 2 |
+| Klassifizierungsmethode | Manuell gewählte Schwellen | Manuell gewählte, gerundete Schwellen |
+| Absolute Veränderung | Alle 25 Kantone als Balkendiagramm | Die fünf grössten absoluten Zuwächse |
+| Massstab und Nordpfeil | Nicht vorhanden | Vorhanden |
+| Direkter Bezug auf Slocum et al. | Nicht Teil des Arbeitsauftrags | Ausführlich dokumentiert |
+- **Alternative Erklärung für Unterschiede (Variabilität der KI):** [Da generative KI bei identischen Prompts unterschiedliche Ergebnisse erzeugen kann, lassen sich die beobachteten Unterschiede nicht ausschliesslich auf die zusätzliche Fachliteratur zurückführen. Zudem erhielt A2 eine ausdrückliche Anweisung zur Anwendung der Literatur, weshalb sowohl die bereitgestellte Quelle als auch der veränderte Arbeitsauftrag die Ergebnisse beeinflusst haben können.]
 
 ## Schritt 3 – Kontrolle und Überarbeitung
 
@@ -355,42 +367,42 @@ Gesamturteil: Die Karte ist nach der erneuten Prüfung technisch konsistent, die
 
 **Änderungen zwischen Erst- und Endfassung:**
 
-- [Änderung 1: Anlass; von wem vorgeschlagen; Wirkung]
-- [Änderung 2: Anlass; von wem vorgeschlagen; Wirkung]
+- [Änderung 1: Anlass; Initiative des Benutzers: Bereitstellung historischer Kantonsgrenzen und Aufforderung zur Neuerstellung. Die ursprüngliche Kreissymbolkarte wurde durch eine Choroplethenkarte mit historischen Kantonsflächen ersetzt. Die Bevölkerungswerte und die fünf Klassengrenzen blieben unverändert.]
+- [Änderung 2: Anlass; Menschlicher Kontrollauftrag, Umsetzung durch KI: Nach Aufforderung zur vollständigen Qualitätskontrolle überarbeitete die KI die Legende, ergänzte Klassenhäufigkeiten, präzisierte die Balkenskalen und dokumentierte die unterschiedlichen Zählungsdaten sowie bestehende geografische Unsicherheiten. Ausserdem wurde die unzutreffende Bezeichnung «Historischer Kartenatlas» durch «Historische Themenkarte» ersetzt]
 
-**Endgültiger kartographischer Output:** [Dateiname/Pfad, Format]
+**Endgültiger kartographischer Output:** [[schweiz_kantone_bevoelkerungsentwicklung_1850_1900_grenzen_1901.pdf](https://github.com/user-attachments/files/35061044/schweiz_kantone_bevoelkerungsentwicklung_1850_1900_grenzen_1901.pdf), PDF]
 
 ## Evaluation anhand der theoretischen Qualitätsdimensionen
 
 | Qualitätsdimension | Prüfkriterium | Beobachtung / Ergebnis | Belegdatei |
 |---|---|---|---|
-| Datenqualität | Zahlen für 1850 und 1900 korrekt und vollständig | [Eintrag] | [Pfad] |
-| Datenqualität | Berechnung der Veränderungen korrekt | [Eintrag] | [Pfad] |
-| Datenqualität | Historische Kantonszuordnung / Gebietsstände korrekt | [Eintrag] | [Pfad] |
-| Gestalterische Qualität | Geeignete Kartenart und Klassifikation | [Eintrag] | [Pfad] |
-| Gestalterische Qualität | Farbgestaltung und Lesbarkeit | [Eintrag] | [Pfad] |
-| Gestalterische Qualität | Legende, Titel und Beschriftung | [Eintrag] | [Pfad] |
-| Wissenschaftlich-technische Qualität | Quellen und Datenherkunft angegeben | [Eintrag] | [Pfad] |
-| Wissenschaftlich-technische Qualität | Arbeitsschritte dokumentiert | [Eintrag] | [Pfad] |
-| Wissenschaftlich-technische Qualität | Ergebnis unter angegebenen Bedingungen reproduzierbar | [Eintrag / Einschränkung] | [Pfad] |
+| Datenqualität | Zahlen für 1850 und 1900 korrekt und vollständig | Bewertung: Erfüllt. Die KI extrahierte alle 25 kantonalen Gebietseinheiten mit insgesamt 50 Bevölkerungswerten. Die rechnerisch kontrollierten Gesamtsummen stimmen für beide Jahre mit den im Protokoll angegebenen Quellenwerten überein. Die KI meldete keine Transkriptionsfehler. | [Überprüfung Datenextraktion.xlsx](https://github.com/user-attachments/files/35061075/Uberprufung.Datenextraktion.xlsx) |
+| Datenqualität | Berechnung der Veränderungen korrekt | Bewertung: Erfüllt. Die absoluten und relativen Bevölkerungsveränderungen wurden korrekt definiert. Die dokumentierten Gesamtwerte (+922'703 Einwohner, +38,6 %) sind rechnerisch nachvollziehbar. | [Überprüfung Datenextraktion.xlsx](https://github.com/user-attachments/files/35061090/Uberprufung.Datenextraktion.xlsx) |
+| Datenqualität | Historische Kantonszuordnung / Gebietsstände korrekt | Nach Bereitstellung des historischen GeoJSON wurden laut KI alle 25 Kantone erfolgreich zugeordnet. Die Karte verwendet einheitlich den Gebietsstand vom 01.01.1901. Historische Gebietsveränderungen zwischen 1850 und 1900 wurden nicht seperat berücksichtigt. | [schweiz_kantone_bevoelkerungsentwicklung_1850_1900_grenzen_1901.pdf](https://github.com/user-attachments/files/35061130/schweiz_kantone_bevoelkerungsentwicklung_1850_1900_grenzen_1901.pdf) |
+| Gestalterische Qualität | Geeignete Kartenart und Klassifikation | Bewertung: Erfüllt. A2 verwendet eine Choroplethenkarte für relative Bevölkerungsveränderungen und separate Balkenranglisten für die grössten relativen und absoluten Zuwächse. Diese Trennung ist kartografisch sinnvoll und vermeidet die flächenhafte Darstellung absoluter Einwohnerzahlen. Die fünf gerundeten Klassen ermöglichen eine übersichtliche Darstellung, wurden jedoch nicht anhand eines statistischen Optimierungsverfahrens festgelegt. Besonders die gemeinsame Klassierung von Basel-Stadt (+277,9 %) und Genf (+106,7 %) führt zu einem Informationsverlust, der durch die ergänzende Rangliste teilweise ausgeglichen wird. | [siehe oben] |
+| Gestalterische Qualität | Farbgestaltung und Lesbarkeit | Bewertung: Erfüllt. Die Karte verwendet eine sequentielle Blaugrünskala mit zunehmender Farbintensität. Kantonskürzel sind weitgehend gut lesbar, kleine Kantone werden mithilfe zusätzlicher Beschriftungen und Hinweislinien hervorgehoben. Die Karte besitzt eine klare visuelle Hierarchie, hier steht die Choroplethenkarte im Vordergrund und die Ranglisten liefern ergänzende Informationen. Einschränkungen bestehen bei der Unterscheidbarkeit benachbarter heller Farbstufen und bei den methodischen Hinweisen am Kartenrand  | [siehe oben] |
+| Gestalterische Qualität | Legende, Titel und Beschriftung | Bewertung: Erfüllt. Die Karte hat einen aussagekräftigen Titel, eine zeitliche Einordnung, sowie eine vollständige Legende, Massstabsleiste und Nordpfeil. Positiv sind auch die Angabe von Klassenhäufigkeiten, Erläuterung nicht eingefärbter Flächen und die getrennte Beschriftung der Ranglisten. Quellenangaben sind relativ allgemein gehalten und enthalten keine vollständigen bibliografischen Referenzen. Insgesamt ermöglicht die Gestaltung gute Orientierung und Interpretation der Bevölkerungsentwicklung | [siehe oben] |
+| Wissenschaftlich-technische Qualität | Quellen und Datenherkunft angegeben | Bewertung: Erfüllt. Die Quellen wurden in der Methodendokumentation benannt. Die KI dokumentierte ihre kartographischen Entscheide passend mit Seitenzahlen aus Slocum et al.. Ohne menschliche Einflüsse ist es für die KI allerdings nicht möglich die bibliographischen angaben korrekt auszuführen. Der historische Grenzdatensatz ist ausserdem nicht unabhängig verifiziert worden. | [siehe oben] |
+| Wissenschaftlich-technische Qualität | Arbeitsschritte dokumentiert | Bewertung: Erfüllt. Die KI dokumentierte ihre Schritte in mehreren Methodendokumentationen. Positiv sind die Begründungen kartographischer Entscheide, sowie die vorgenommenen Überarbeitungen und Unsicherheiten. Das Archivierte Material enthällt jedoch nicht sämtliche genannten Daten und Softwareversionen | [qualitaetskontrolle.py](https://github.com/user-attachments/files/35061544/qualitaetskontrolle.py); [methodik_karte_kantonsgrenzen_1901.md](https://github.com/user-attachments/files/35061581/methodik_karte_kantonsgrenzen_1901.md) |
+| Wissenschaftlich-technische Qualität | Ergebnis unter angegebenen Bedingungen reproduzierbar | Bewertung: teilweise Erfüllt. Die KI stellte den Python-code zur Kartenerstellung, sowie den zur Überprüfung bereit. Jedoch ist eine Reproduktion ohne das manuelle einfügen des Geodatensatzes nicht möglich. Auch das Endgültige Generierungsskript für das Endprodukt fehlt. | [siehe oben] |
 
 ## Zugehörige Dateien
 
-- Historische Quellentabelle: [Pfad]
-- Ursprünglicher KI-Datensatz: [Pfad]
-- Überarbeiteter KI-Datensatz: [Pfad]
-- Manuell überprüfter Referenzdatensatz: [Pfad]
-- Historischer Geodatensatz: [Pfad]
-- Erste Kartenfassung: [Pfad]
-- Endgültige Karte: [Pfad]
+- Historische Quellentabelle: [<img width="686" height="949" alt="Ausgangsbildausschnitt_KI_Geschichte" src="https://github.com/user-attachments/assets/6f50448a-12d9-4b17-a11a-eb29aec61234" />]
+- Ursprünglicher KI-Datensatz: [[Wohnbevoelkerung_Schweizer_Kantone_1850_1900.csv](https://github.com/user-attachments/files/35061852/Wohnbevoelkerung_Schweizer_Kantone_1850_1900.csv)]
+- Überarbeiteter KI-Datensatz: [[Wohnbevoelkerung_Schweizer_Kantone_1850_1900_geprueft.csv](https://github.com/user-attachments/files/35061866/Wohnbevoelkerung_Schweizer_Kantone_1850_1900_geprueft.csv)]
+- Manuell überprüfter Referenzdatensatz: [[Überprüfung Datenextraktion.xlsx](https://github.com/user-attachments/files/35061868/Uberprufung.Datenextraktion.xlsx)]
+- Historischer Geodatensatz: [Zu finden in GitHub unter "Boundaries_K4_Canton_19010101.geojson"]
+- Erste Kartenfassung: [<img width="3440" height="2140" alt="karte_schweiz_bevoelkerungsentwicklung_1850_1900" src="https://github.com/user-attachments/assets/1020de85-619c-4c98-8747-0fd58d3bab14" />]
+- Endgültige Karte: [[schweiz_kantone_bevoelkerungsentwicklung_1850_1900_grenzen_1901.pdf](https://github.com/user-attachments/files/35061898/schweiz_kantone_bevoelkerungsentwicklung_1850_1900_grenzen_1901.pdf)]
 - Vollständiger Chatverlauf / Promptprotokoll: [Pfad]
 - Ergänzende Screenshots / Fehlermeldungen: [Pfad]
 
 ## Schlussfolgerung (erst nach der Durchführung ausfüllen)
 
-- **Stärken des Vorgehens:** [Beobachtung]
-- **Schwächen und Fehlerquellen:** [Beobachtung]
-- **Grad der menschlichen Einflussnahme:** [Beobachtung]
-- **Vergleich zum Referenzprodukt C:** [Beobachtung]
-- **Bedeutung für die übergeordnete Forschungsfrage:** [Beurteilung]
-- **Grenzen der Aussagekraft (Einzelversuch, KI-Variabilität):** [Eintrag]
+- **Stärken des Vorgehens:** [Die KI extrahierte sämtliche historischen Bevölkerungsdaten korrekt und erstellte daraus verschiedene kartografische Darstellungen. Besonders positiv ist die ausführliche Begründung der Gestaltungsentscheidungen unter Bezugnahme auf die bereitgestellte Fachliteratur sowie die eigenständige Überarbeitung einzelner Kartenelemente nach einem Kontrollauftrag.]
+- **Schwächen und Fehlerquellen:** [Trotz bereitgestellter Fachliteratur verwendete die KI zunächst eine Kreissymbolkarte mit angenäherten Hauptortpositionen anstelle historischer Kantonsflächen. Weitere Einschränkungen bestehen in den manuell festgelegten Klassengrenzen, der fehlenden unabhängigen Überprüfung der historischen Geodaten und der unvollständigen Archivierung der Reproduktionsdateien.]
+- **Grad der menschlichen Einflussnahme:** [Die Datenextraktion und erste Kartenerstellung erfolgten weitgehend eigenständig durch die KI. Für die Erstellung einer Karte mit historischen Kantonsflächen musste der Benutzer jedoch zusätzliche Geodaten bereitstellen und die abschliessende Qualitätskontrolle ausdrücklich anstossen.]
+- **Vergleich zum Referenzprodukt C:** [A2 bietet gegenüber C eine stärkere visuelle Hervorhebung auffälliger Kantone und ergänzt die räumliche Darstellung durch Ranglisten relativer und absoluter Bevölkerungsveränderungen. C verwendet hingegen eine feinere, nach Natural Breaks erstellte Klassifikation mit acht Klassen und stellt die Kantonsflächen grossflächiger dar.]
+- **Bedeutung für die übergeordnete Forschungsfrage:** [A2 zeigt, dass die gezielte Einbindung kartografischer Fachliteratur die Begründung und Ausgestaltung KI-generierter Karten unterstützen kann. Gegenüber A1 lassen sich Unterschiede in der kartografischen Umsetzung und Dokumentation feststellen, während bei der bereits fehlerfreien Datenextraktion keine Verbesserung erreicht wurde. Ein eindeutiger kausaler Zusammenhang zwischen der Literaturbereitstellung und den Qualitätsunterschieden lässt sich jedoch nicht nachweisen.]
+- **Grenzen der Aussagekraft (Einzelversuch, KI-Variabilität):** [Da A2 lediglich einen einzelnen Versuch mit einem generativen KI-Modell darstellt, sind die Ergebnisse nicht ohne Weiteres verallgemeinerbar. Unterschiede gegenüber A1 können neben der bereitgestellten Fachliteratur auch durch die ergänzende Instruktion und die Variabilität generativer KI entstanden sein.]
