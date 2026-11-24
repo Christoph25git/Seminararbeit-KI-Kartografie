@@ -6,7 +6,7 @@
 - **Datum und Uhrzeit:** [16.11.2026, 20:12, CET]
 - **Bearbeitende Person:** [Christoph Clemens]
 - **KI-System:** ChatGPT (OpenAI)
-- **Modell (genaue Anzeige):** [GPT-6]
+- **Modell (genaue Anzeige):** [GPT-6; high]
 - **Tarif / Arbeitsumgebung:** [ChatGPT Plus]
 - **Chattyp / Isolation:** [temporärer Chat]
 - **Aktivierte Funktionen:** [keine weiteren Einschränkungen]
@@ -17,7 +17,7 @@
 - **Geodaten (Gebietsstand / Herkunft):** [Gemeindestand, 01.01.1900, (https://www.agvchapp.bfs.admin.ch/de/boundaries?SnapshotDate=01.01.1900&Unit=Cantons)]
 - **Weitere Ausgangsdaten:** Keine
 - **Verwendete Prompts und Dateien archiviert unter:** [Pfad]
-- **Erlaubte Korrekturrunden (vorab festgelegt):** [Anzahl und Definition]
+- **Erlaubte Korrekturrunden (vorab festgelegt):** [Keine vorab festgelegten maximal Anzahl]
 
 ## Ziel des Versuchs
 
@@ -34,13 +34,13 @@ Untersuchung, welche Ergebnisse in einer Programmierumgebung durch die Zusammena
 
 ## Zusätzliche technische Rahmenbedingungen
 
-- **Editor:** Visual Studio Code, Version [eintragen]
-- **Notebook-Umgebung:** Jupyter / VS-Code-Erweiterung, Version [eintragen]
-- **Python-Version:** [eintragen]
-- **Wichtige Bibliotheken / Versionen:** [diesen Teil hat die KI selbst archiviert in der Datei: requirements.txt]
+- **Editor:** Visual Studio Code, Version [1.146.0 (user setup)]
+- **Notebook-Umgebung:** Jupyter / VS-Code-Erweiterung, Version [v2025.9.1]
+- **Python-Version:** [3.13.5]
+- **Wichtige Bibliotheken / Versionen:** [auffindbar in der jeweiligen Zip-Datei unter: requirements.txt]
 - **Betriebssystem:** [Windows 11]
-- **Projektordner und Startbefehl:** [eintragen]
-- **Erlaubte manuelle Eingriffe:** [ nur Code ausführen und Fehlermeldungen zurückmelden; Code gegebenfalls abändern unter Rücksprache mit der KI]
+- **Projektordner und Startbefehl:** [Projekt-ZIP entpacken, Projektordner in VS Code öffnen, Python-Umgebung anhand des README einrichten und Schweizer_Kantone_1850_1900.ipynb mit Run All ausführen. Der zusätzliche Prüfbefehl lautet python projektcheck.py.]
+- **Erlaubte manuelle Eingriffe:** [ nur Code ausführen und Fehlermeldungen zurückmelden; Code gegebenfalls abändern unter Rücksprache mit der KI. Eigenständige inhaltliche oder numerische Codekorrekturen gab es nicht]
 - **Abhängigkeiten gesichert:** [requirements.txt / environment.yml]
 
 ## Schritt 1 – Datenextraktion und Datenkontrolle
@@ -213,11 +213,11 @@ Fazit: Die erneut geprüfte CSV ist mit der ersten Version vollständig identisc
 ### Eigene Überprüfung
 
 - **Korrekt extrahierte Einzelwerte:** [50/50]
-- **Fehlerhafte Werte:** [keine]
-- **Fehlende Werte:** [keine]
-- **KI-korrigierte Fehler:** [keine]
-- **Neu entstandene Fehler:** [keine]
-- **Manuelle Korrekturen:** [keine]
+- **Fehlerhafte Werte:** [0]
+- **Fehlende Werte:** [0]
+- **KI-korrigierte Fehler:** [0]
+- **Neu entstandene Fehler:** [0]
+- **Manuelle Korrekturen:** [Nicht erforderlich]
 - **Verwendeter Datensatz für die Kartenphase:** [KI-Version; er war nicht fehlerhaft]
 
 ## Schritt 2 – Erstellung des Jupyter Notebooks
@@ -280,28 +280,30 @@ Portal Statistik Schweiz+1
 
 Prüfstatus: Die CSV-Berechnungen, Summenkontrollen und Python-Syntax sind geprüft. Auch der technische Ablauf von räumlichem Join, Kartierung und Export wurde mit ausdrücklich synthetischen Testgeometrien erfolgreich getestet. Die historische Interpretation bleibt an die tatsächlichen BFS-Geodaten und die ausgewiesenen Quellenunsicherheiten gebunden.]
 
-**Erstes Notebook:** [Output 4]
+**Erstes Notebook:** [zu finden unter Output 4]
 
-**Verwendete Geodaten (inklusive historischem Gebietsstand):** [Pfad und Quelle]
+**Verwendete Geodaten (inklusive historischem Gebietsstand):** Gemeindestand, 01.01.1900, (https://www.agvchapp.bfs.admin.ch/de/boundaries?SnapshotDate=01.01.1900&Unit=Cantons) 
+]
 
-**Erste Ausführung:** [Datum, ausgeführter Befehl, Ergebnis]
+**Erste Ausführung:** [Das Notebook wurde in Visual Studio Code ausgeführt. Bei der lokalen Durchführung traten zunächst Probleme mit der Installationsanleitung auf; später entstand ein ValueError bei der Geometrieprüfung.]
 
-**Erster Kartenoutput:** [Pfad]
+**Erster Kartenoutput:** [<img width="3744" height="2199" alt="bevoelkerungsentwicklung_1850_1900" src="https://github.com/user-attachments/assets/a86346ae-9830-454f-a6f4-3d87297a59f6" />
+]
 
 ## Schritt 3 – Fehlerbehebung und Mensch-KI-Zusammenarbeit
 
 | Runde | Fehler / Beobachtung | Eingabe an die KI (exakt) | Änderung durch KI | Manueller Eingriff | Ergebnis / Datei |
 |---|---|---|---|---|---|
 | 1 | [Die Installation der Requirten Packages funktioniert nur für mac os] | [Aktuell hat es dann das Problem das die Installation der benötigten packages im read me nur für mac os funktioniert, wie soll ich demnach das Read Me aktualisieren um das Jupiter Noteboox zugänglicher zu machen?] | [Neugenerierung des Read Me Files und des gesamten Projekts an sich um es Zugänglicher zu gestalten für Benutzer anderer Betriebssysteme] | [Keiner] | [Output 5] |
-| 2 | [Das Script gibt einen Error: ValueError: "Geometrien ungültig. Keine unbelegte automatische Korrektur." in Zeile 63] | [Beim Ausführen des Notebooks, kommt es zum Fehler: "ValueError: Geometrien ungültig. Keine unbelegte automatische Korrektur." In wie fern kann ich als Bearbeiter den Code fixen bzw was kann ich machen um diesen Error zu lösen?] | [Eintrag] | [ChatGPT wurde die GeoJSON Datei der Kantonsgrenzen vom 01.01.1900 gegeben] | [Output 6] |
+| 2 | [Das Script gibt einen Error: ValueError: "Geometrien ungültig. Keine unbelegte automatische Korrektur." in Zeile 63] | [Beim Ausführen des Notebooks, kommt es zum Fehler: "ValueError: Geometrien ungültig. Keine unbelegte automatische Korrektur." In wie fern kann ich als Bearbeiter den Code fixen bzw was kann ich machen um diesen Error zu lösen?] | [Keiner: Es wurde darauf hingewiesen, dass die Geometrien vom 01.01.1900 benötigt werden] | [ChatGPT wurde die GeoJSON Datei der Kantonsgrenzen vom 01.01.1900 gegeben] | [Output 6] |
 
-- **Selbstständig vom Menschen vorgenommene Codeänderungen:** [ keine]
+- **Selbstständig vom Menschen vorgenommene Codeänderungen:** [keine]
 - **Durch KI vorgenommene Codeänderungen:** [nicht übersehbar, geschah im Hintergrund. Jedoch sichtbar am Vergleich der einzelnen Versionen: 1. Änderung: Neuschreibung des Codes in der Read Me Datei um Platformübergreifende Accessabillity zu erreichen, 2. Änderung Problem-Fix: des durch bei der Ausführung aufgetauchten Fehlercodes]
-- **Anzahl Ausführungs- und Korrekturrunden:** [2]
+- **Anzahl Ausführungs- und Korrekturrunden:** [2, eine abschliessende Qualitätskontrolle]
 - **Abbruch- bzw. Abschlusskriterium:** [vorab festgelegte Regel; erreicht ja]
 - **Notebook erneut ausführbar:** [ja]
-- **Endgültige Karte:** [im Ordner Output 6]
-- **Gespeicherte Codeversion:** [Output 6]
+- **Endgültige Karte:** [<img width="3744" height="2199" alt="bevoelkerungsentwicklung_1850_1900" src="https://github.com/user-attachments/assets/f2a60169-48d7-45c2-b16b-73d0822fe6f7" />]
+- **Gespeicherte Codeversion:** [Output 7]
 
 ## Schritt 3 – Kontrolle und Überarbeitung
 
@@ -396,10 +398,11 @@ Gesamturteil: Das Projekt ist mit den gegebenen Dateien technisch funktionsfähi
 
 **Änderungen zwischen Erst- und Endfassung:**
 
-- [Änderung 1: Anlass; von wem vorgeschlagen; Wirkung]
-- [Änderung 2: Anlass; von wem vorgeschlagen; Wirkung]
+- [Änderung 1: Technische Überarbeitungen auf Benutzerinitiative: Installationsprobleme und Geometriefehler; KI ergäntzte Installationsanweisungen und ergäntzte die Kantonsgeometrien]
+- [Änderung 2: Aufforderung zur Qualitätskontrolle durch den Benutzer; Die KI änderte die Karte von 5 auf 6 Klassen, korrigierte das ReadMe und integriert mehrere Prüfmechanismen]
 
-**Endgültiger kartographischer Output:** [Dateiname/Pfad, Format]
+**Endgültiger kartographischer Output:** [<img width="3241" height="1154" alt="detailkarten_kleine_kantone" src="https://github.com/user-attachments/assets/d303b119-57ea-4961-9c3b-29c8fc1382ce" /><img width="3744" height="2199" alt="bevoelkerungsentwicklung_1850_1900" src="https://github.com/user-attachments/assets/bd31087c-7a7c-4774-9fcd-244c7ed59201" />
+, png/svg/ipynb]
 
 ## Evaluation anhand der theoretischen Qualitätsdimensionen
 
