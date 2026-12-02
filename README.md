@@ -35,8 +35,8 @@ Für weitere Infos und die ZIP-Datei aller
 - [ReadME des letzten Outputs](https://github.com/user-attachments/files/35746895/README.md)
 - [Datengrundlage](./Ausgangsbildausschnitt_KI_Geschichte.png)
 - [Geodaten](./Boundaries_K4_Canton_19000101.geojson)
-- [Kartografisches Endprodukt volle Karte](Endprodukt_B_Ganze_Karte)
-- [Kartographisches Endprodukt Detailkarten](Endprodukt_B_Detailkarte)
+- [Kartografisches Endprodukt volle Karte](./Endprodukt_B_Ganze_Karte.png)
+- [Kartographisches Endprodukt Detailkarten](./Endprodukt_B_Detailkarte.png)
 - [Originaler Chatverlauf](https://chatgpt.com/share/6b101b50-55dc-83ed-b0e9-8eea25a9010b)
 
 </details>
