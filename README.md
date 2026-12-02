@@ -1,5 +1,5 @@
 # Seminararbeit-KI-Kartografie
-Hier das Repository zu meinem Versuch für die Seminararbeit KI in den Geschichtswissenschaften
+Hier das Repository zu meinem Versuch für die Seminararbeit KI in den Geschichtswissenschaften, in der folgenden Struktur findet man die Protokolle und Prompts
 
 
 ## Repository-Struktur
