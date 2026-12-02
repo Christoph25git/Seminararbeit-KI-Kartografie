@@ -20,7 +20,7 @@ Hier das Repository zu meinem Versuch für die Seminararbeit KI in den Geschicht
 </details>
 
 <details>
-<summary><b>📁 Versuch A2 – ChatGPT mit Slocum</b></summary>
+<summary><b>📁 Versuch A2 – ChatGPT mit Fachliteratur</b></summary>
 
 - [Versuchsdokumentation](./A2_ChatGPT_mit_Slocum.md)
 - [Datengrundlage](./Ausgangsbildausschnitt_KI_Geschichte.png)
