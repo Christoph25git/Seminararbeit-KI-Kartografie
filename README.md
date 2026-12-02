@@ -35,8 +35,8 @@ Für weitere Infos und die ZIP-Datei aller
 - [ReadME des letzten Outputs](https://github.com/user-attachments/files/35746895/README.md)
 - [Datengrundlage](./Ausgangsbildausschnitt_KI_Geschichte.png)
 - [Geodaten](./Boundaries_K4_Canton_19000101.geojson)
-- [Kartografisches Endprodukt (volle Karte)](<img width="3744" height="2199" alt="bevoelkerungsentwicklung_1850_1900" src="https://github.com/user-attachments/assets/696c96ed-e438-4751-bfb7-8b8852fbceae" />)
-- [Kartographisches Endprodukt (Detailkarten)](<img width="3241" height="1154" alt="detailkarten_kleine_kantone" src="https://github.com/user-attachments/assets/269f4d50-5922-4fc7-b890-5f56b473fe76" />)
+- [Kartografisches Endprodukt volle Karte](<img width="3744" height="2199" alt="bevoelkerungsentwicklung_1850_1900" src="https://github.com/user-attachments/assets/696c96ed-e438-4751-bfb7-8b8852fbceae" />)
+- [Kartographisches Endprodukt Detailkarten](<img width="3241" height="1154" alt="detailkarten_kleine_kantone" src="https://github.com/user-attachments/assets/269f4d50-5922-4fc7-b890-5f56b473fe76" />)
 - [Originaler Chatverlauf](https://chatgpt.com/share/6b101b50-55dc-83ed-b0e9-8eea25a9010b)
 
 </details>
