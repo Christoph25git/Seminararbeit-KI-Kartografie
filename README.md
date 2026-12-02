@@ -1,5 +1,6 @@
 # Seminararbeit-KI-Kartografie
 Hier das Repository zu meinem Versuch für die Seminararbeit KI in den Geschichtswissenschaften, in der folgenden Struktur findet man die Protokolle, Datengrundlagen, Geodaten, Kartographische Endprodukte und den Originalen Chatverlauf
+Für weitere Infos und die ZIP-Datei aller 
 
 
 ## Repository-Struktur
@@ -45,3 +46,9 @@ Hier das Repository zu meinem Versuch für die Seminararbeit KI in den Geschicht
 - [Referenzkarte](https://github.com/user-attachments/files/35745540/GiS-Gesch_Karte.pdf)
 
 </details>
+
+## Kontakt
+
+Bei Fragen zur Seminararbeit, zur Versuchsdokumentation zu den bereitgestellten Daten und Anfragen zu den restlichen Outputs:
+
+[Kontakt per E-Mail](mailto:christoph.clemens@uzh.ch?subject=Seminararbeit%20KI%20und%20Kartografie)
