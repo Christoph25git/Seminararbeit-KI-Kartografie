@@ -27,7 +27,7 @@ Hier das Repository zu meinem Versuch für die Seminararbeit KI in den Geschicht
 </details>
 
 <details>
-<summary><b>📁 Versuch B – VS Code / Jupyter</b></summary>
+<summary><b>📁 Versuch B – ChatGPT mit VS Code / Jupyter</b></summary>
 
 - [Versuchsdokumentation](./B_VSCode_Jupyter.md)
   - Python-Code
